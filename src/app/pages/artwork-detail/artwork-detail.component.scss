@@ -176,6 +176,7 @@
 
 .artwork-viewer__tabs {
   display: flex;
+  flex-wrap: wrap;
   min-height: 64px;
   align-items: center;
   justify-content: center;
@@ -541,10 +542,11 @@
 
   .artwork-viewer__tabs {
     min-height: 54px;
-    justify-content: flex-start;
-    gap: 1.2rem;
-    overflow-x: auto;
-    padding-inline: 18px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0;
+    padding: 4px;
+    button { min-height: 42px; align-items: center; justify-content: center; }
   }
 
   .artwork-information h1 {

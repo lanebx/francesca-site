@@ -57,8 +57,18 @@
         (keydown.arrowleft)="previousView()"
         (keydown.arrowright)="nextView()"
       >
-        @for (view of views(); track view.src; let index = $index) {
-          <img
+        @for (view of views(); track view; let index = $index) {
+          @if (view.scene; as scene) {
+            @if (activeView() === index) {
+              <app-artwork-scene
+                [scene]="scene" [src]="view.src" [ratio]="ratio()"
+                [dimensions]="current.dimensions" [scaleNote]="copy[language()].scaleNote"
+                [title]="artworkTitle(current, language()) + ' · ' + copy[language()][scene]"
+              />
+            }
+          } @else {
+          <img #photo
+            (load)="index === 0 && ratio.set(photo.naturalWidth / photo.naturalHeight)"
             [class.is-active]="activeView() === index"
             [src]="view.src"
             [alt]="
@@ -72,6 +82,7 @@
             [attr.loading]="index === 0 ? 'eager' : 'lazy'"
             draggable="false"
           />
+          }
         }
 
         @if (views().length > 1) {
@@ -96,13 +107,22 @@
 
       @if (views().length > 1) {
         <div class="artwork-viewer__tabs" aria-label="Choose artwork view">
-          @for (view of views(); track view.src; let index = $index) {
+          @for (view of views(); track view; let index = $index) {
             <button
               type="button"
               [class.is-active]="activeView() === index"
+              [attr.aria-pressed]="activeView() === index"
               (click)="setView(index)"
             >
-              {{ view.label === "Detail" ? copy[language()].detail : view.label }}
+              @switch (view.label) {
+                @case ('Artwork') { {{ copy[language()].original }} }
+                @case ('close') { {{ copy[language()].close }} }
+                @case ('exhibition') { {{ copy[language()].exhibition }} }
+                @case ('room') { {{ copy[language()].room }} }
+                @case ('In situ') { {{ copy[language()].room }} }
+                @case ('Detail') { {{ copy[language()].detail }} }
+                @default { {{ view.label }} }
+              }
               <span>{{ (index + 1).toString().padStart(2, "0") }}</span>
             </button>
           }

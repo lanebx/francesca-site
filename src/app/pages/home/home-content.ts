@@ -9,7 +9,6 @@ export const HOME_COPY = {
       publications: 'Publications',
       contact: 'Contact',
     },
-    scroll: 'Scroll to enter',
     museum: {
       aout: {
         title: 'August',
@@ -24,12 +23,11 @@ export const HOME_COPY = {
         medium: 'Ash & mixed media on canvas',
       },
     },
-    statementEyebrow: 'The practice',
     statement:
       'Working with ash and light, Francesca Cho transforms traces of loss into enduring images of hope.',
     viewWork: 'View work',
     viewAllWorks: 'View all works',
-    exhibitionEyebrow: 'Latest exhibition',
+    exhibitionEyebrow: 'Featured exhibition',
     exhibitionTitle: 'Confluence',
     exhibitionDate: '04—18 July 2026',
     exhibitionPlace: 'Atelier Galerie FCW · Avignon',
@@ -38,7 +36,6 @@ export const HOME_COPY = {
     explore: 'Explore exhibition',
     quote: 'Hope is the flame that will never be extinguished.',
     quoteBy: 'Tabish Khan · London art critic, 2025',
-    biographyEyebrow: 'A life between places',
     biographyTitle:
       'From Korea to London, and from London to the light of southern France.',
     biographyBody:
@@ -73,7 +70,6 @@ export const HOME_COPY = {
       publications: 'Publications',
       contact: 'Contact',
     },
-    scroll: 'Faire défiler pour entrer',
     museum: {
       aout: {
         title: 'Août',
@@ -88,12 +84,11 @@ export const HOME_COPY = {
         medium: 'Cendre et techniques mixtes sur toile',
       },
     },
-    statementEyebrow: 'La pratique',
     statement:
       'À travers la cendre et la lumière, Francesca Cho transforme les traces de la perte en images durables d’espoir.',
     viewWork: 'Voir l’œuvre',
     viewAllWorks: 'Voir toutes les œuvres',
-    exhibitionEyebrow: 'Dernière exposition',
+    exhibitionEyebrow: 'Exposition à la une',
     exhibitionTitle: 'Confluence',
     exhibitionDate: '04—18 juillet 2026',
     exhibitionPlace: 'Atelier Galerie FCW · Avignon',
@@ -102,7 +97,6 @@ export const HOME_COPY = {
     explore: 'Découvrir l’exposition',
     quote: 'L’espoir est la flamme qui ne s’éteindra jamais.',
     quoteBy: 'Tabish Khan · Critique d’art londonien, 2025',
-    biographyEyebrow: 'Une vie entre plusieurs lieux',
     biographyTitle:
       'De la Corée à Londres, puis de Londres à la lumière du sud de la France.',
     biographyBody:
@@ -137,7 +131,6 @@ export const HOME_COPY = {
       publications: '출판',
       contact: '문의',
     },
-    scroll: '스크롤하여 들어가기',
     museum: {
       aout: {
         title: '8월',
@@ -152,12 +145,11 @@ export const HOME_COPY = {
         medium: '캔버스에 재와 혼합 매체',
       },
     },
-    statementEyebrow: '작업 세계',
     statement:
       '조 프란체스카는 재와 빛을 통해 상실의 흔적을 오래 지속되는 희망의 이미지로 변환합니다.',
     viewWork: '작품 보기',
     viewAllWorks: '모든 작품 보기',
-    exhibitionEyebrow: '최근 전시',
+    exhibitionEyebrow: '주목할 전시',
     exhibitionTitle: 'Confluence',
     exhibitionDate: '2026년 7월 4일—18일',
     exhibitionPlace: 'Atelier Galerie FCW · Avignon',
@@ -166,7 +158,6 @@ export const HOME_COPY = {
     explore: '전시 보기',
     quote: '희망은 결코 꺼지지 않는 불꽃이다.',
     quoteBy: 'Tabish Khan · 런던 미술 평론가, 2025',
-    biographyEyebrow: '장소를 잇는 삶',
     biographyTitle:
       '한국에서 런던으로, 그리고 런던에서 프랑스 남부의 빛으로.',
     biographyBody:

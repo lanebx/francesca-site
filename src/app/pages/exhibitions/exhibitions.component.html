@@ -53,14 +53,8 @@
 
 <main>
   <section class="exhibitions-intro" aria-labelledby="exhibitions-title">
-    <p class="exhibitions-intro__index">
-      01 — {{ exhibitions.length.toString().padStart(2, "0") }}
-    </p>
     <h1 id="exhibitions-title">{{ copy[language()].title }}</h1>
     <p class="exhibitions-intro__copy">{{ copy[language()].intro }}</p>
-    <p class="exhibitions-intro__scroll-hint">
-      {{ copy[language()].scrollHint }} <span aria-hidden="true">↓</span>
-    </p>
     <span class="exhibitions-intro__line" aria-hidden="true"></span>
   </section>
 

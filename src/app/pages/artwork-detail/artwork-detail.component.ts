@@ -13,21 +13,26 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { ARTWORKS, artworkTitle } from '../../core/data/artworks';
 import { SiteLanguage } from '../../core/models/artwork.model';
 
+import { ArtworkSceneComponent } from './artwork-scene.component';
+import { Scene } from './scene-layout';
+
 interface ArtworkView {
-  label: 'Artwork' | 'Detail' | 'Framed' | 'In situ';
+  label: 'Artwork' | 'Detail' | 'Framed' | 'In situ' | Scene;
   src: string;
+  scene?: Scene;
 }
 
 @Component({
   selector: 'app-artwork-detail',
   standalone: true,
-  imports: [RouterLink],
+  imports: [RouterLink, ArtworkSceneComponent],
   templateUrl: './artwork-detail.component.html',
   styleUrl: './artwork-detail.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ArtworkDetailComponent {
   readonly artworkTitle = artworkTitle;
+  readonly ratio = signal(0);
   readonly activeView = signal(0);
   readonly artworkSlug = signal('');
   readonly fromHome = signal(false);
@@ -68,6 +73,10 @@ export class ArtworkDetailComponent {
       result.push({ label: 'Framed', src: artwork.views.framed });
     }
 
+    for (const scene of ['close', 'exhibition', 'room'] as const) {
+      result.push({ label: scene, scene, src: artwork.views.artwork });
+    }
+
     if (artwork.views.inSitu) {
       result.push({ label: 'In situ', src: artwork.views.inSitu });
     }
@@ -86,6 +95,11 @@ export class ArtworkDetailComponent {
       backHome: 'Back to home',
       category: 'Series',
       detail: 'Detail',
+      room: 'Interior',
+      close: 'Close-up',
+      exhibition: 'Exhibition',
+      scaleNote: 'Illustrative scale',
+      original: 'Artwork',
       inquire: 'Inquire about this work',
       medium: 'Medium',
       next: 'Next',
@@ -100,6 +114,11 @@ export class ArtworkDetailComponent {
       backHome: 'Retour à l’accueil',
       category: 'Série',
       detail: 'Détail',
+      room: 'Intérieur',
+      close: 'Gros plan',
+      exhibition: 'Exposition',
+      scaleNote: 'Échelle indicative',
+      original: 'Œuvre',
       inquire: 'Demander des informations',
       medium: 'Technique',
       next: 'Suivante',
@@ -114,6 +133,11 @@ export class ArtworkDetailComponent {
       backHome: '홈으로 돌아가기',
       category: '연작',
       detail: '세부',
+      room: '인테리어',
+      close: '확대',
+      exhibition: '전시',
+      scaleNote: '참고용 크기',
+      original: '작품',
       inquire: '작품 문의',
       medium: '재료',
       next: '다음',
@@ -133,6 +157,7 @@ export class ArtworkDetailComponent {
     this.route.paramMap
       .pipe(takeUntilDestroyed(this.destroyRef))
       .subscribe((params) => {
+        this.ratio.set(0);
         this.artworkSlug.set(params.get('slug') ?? '');
         this.activeView.set(0);
         window.scrollTo(0, 0);

@@ -50,7 +50,6 @@ export class ExhibitionsComponent implements AfterViewInit {
       intro:
         'A researched chronology of exhibitions, performances, open studios and surviving archival documents from 1997 to the present.',
       archive: 'Complete archive',
-      scrollHint: 'Scroll down',
       archiveIntro:
         'Every record links to a dedicated page with the material currently available: photographs, programme pages, catalogues and source links.',
       open: 'View exhibition',
@@ -66,7 +65,6 @@ export class ExhibitionsComponent implements AfterViewInit {
       intro:
         'Une chronologie documentée des expositions, performances, ateliers ouverts et archives conservées depuis 1997.',
       archive: 'Archives complètes',
-      scrollHint: 'Faites défiler',
       archiveIntro:
         'Chaque notice mène à une page dédiée réunissant les éléments disponibles : photographies, pages de programme, catalogues et liens sources.',
       open: 'Voir l’exposition',
@@ -81,7 +79,6 @@ export class ExhibitionsComponent implements AfterViewInit {
       critics: '비평',
       intro: '전시, 퍼포먼스, 오픈 스튜디오를 시간의 흐름에 따라 천천히 걸어봅니다.',
       archive: '전체 아카이브',
-      scrollHint: '아래로 스크롤',
       archiveIntro:
         '각 기록은 현재 확인 가능한 사진, 프로그램 페이지, 카탈로그, 출처 링크를 모은 상세 페이지로 이어집니다.',
       open: '전시 보기',
