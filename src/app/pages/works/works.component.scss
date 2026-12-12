@@ -42,7 +42,12 @@
   border-radius: 50%;
   font-family: var(--serif);
   font-size: 0.76rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.836rem;
+  }
   letter-spacing: 0.04em;
+  color: var(--wine);
 }
 
 .site-header__nav {
@@ -50,12 +55,17 @@
   align-items: center;
   gap: clamp(1.1rem, 2vw, 2.25rem);
   font-size: 0.736rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.8096rem;
+  }
   letter-spacing: 0.12em;
   text-transform: uppercase;
 
   a {
     position: relative;
     padding: 0.5rem 0;
+    transition: color 250ms ease;
 
     &::after {
       position: absolute;
@@ -76,6 +86,12 @@
       transform: scaleX(1);
       transform-origin: left;
     }
+
+    &:hover,
+    &:focus-visible,
+    &[aria-current="page"] {
+      color: var(--wine);
+    }
   }
 }
 
@@ -91,6 +107,10 @@
     color: inherit;
     cursor: pointer;
     font-size: 0.667rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.7337rem;
+    }
     letter-spacing: 0.1em;
     opacity: 0.5;
     transition: opacity 250ms ease;
@@ -99,6 +119,7 @@
     &:hover,
     &:focus-visible {
       opacity: 1;
+      color: var(--wine);
     }
   }
 }
@@ -111,10 +132,18 @@
 @media (min-width: 1051px) {
   .site-header__nav {
     font-size: 0.8096rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.89056rem;
+    }
   }
 
   .language-switcher button {
     font-size: 0.7337rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.80707rem;
+    }
   }
 }
 
@@ -133,8 +162,13 @@
   align-self: end;
   margin: 0 0 1.2rem;
   font-size: 0.63rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.693rem;
+  }
   letter-spacing: 0.15em;
   text-transform: uppercase;
+  color: var(--wine-soft);
 }
 
 .works-intro h1 {
@@ -162,7 +196,7 @@
   left: 0;
   width: 100%;
   height: 1px;
-  background: rgba(23, 23, 21, 0.18);
+  background: var(--wine-line);
 }
 
 .filter-bar {
@@ -191,8 +225,13 @@
     background: none;
     cursor: pointer;
     font-size: 0.61rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.671rem;
+    }
     letter-spacing: 0.14em;
     text-transform: uppercase;
+    transition: color 250ms ease;
 
     &::after {
       position: absolute;
@@ -213,6 +252,12 @@
       transform: scaleX(1);
       transform-origin: left;
     }
+
+    &:hover,
+    &:focus-visible,
+    &.is-active {
+      color: var(--wine);
+    }
   }
 }
 
@@ -220,6 +265,10 @@
   margin-left: auto;
   color: rgba(23, 23, 21, 0.48);
   font-size: 0.58rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.638rem;
+  }
   letter-spacing: 0.11em;
   text-transform: uppercase;
   white-space: nowrap;
@@ -350,8 +399,13 @@
   align-items: center;
   gap: 1.5rem;
   padding: 0.95rem 1.1rem;
-  background: rgba(250, 248, 242, 0.94);
+  background: rgba(79, 20, 18, 0.94);
+  color: var(--paper);
   font-size: 0.53rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.583rem;
+  }
   letter-spacing: 0.14em;
   opacity: 0;
   text-transform: uppercase;
@@ -363,6 +417,10 @@
   i {
     font-family: var(--serif);
     font-size: 0.9rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.99rem;
+    }
     font-style: normal;
   }
 }
@@ -395,8 +453,12 @@
 }
 
 .artwork-card__number {
-  color: rgba(23, 23, 21, 0.4);
+  color: var(--wine-soft);
   font-size: 0.52rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.572rem;
+  }
   letter-spacing: 0.12em;
 }
 
@@ -416,13 +478,17 @@
   gap: clamp(0.85rem, 1.6vw, 1.6rem);
   color: rgba(23, 23, 21, 0.52);
   font-size: 0.54rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.594rem;
+  }
   letter-spacing: 0.07em;
   line-height: 1.4;
   text-align: right;
 }
 
 .artwork-card__year {
-  color: var(--ink);
+  color: var(--wine);
 }
 
 .works-footer {
@@ -434,6 +500,10 @@
   padding: 5rem 0 2rem;
   border-top: 1px solid rgba(23, 23, 21, 0.16);
   font-size: 0.63rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.693rem;
+  }
   letter-spacing: 0.12em;
   text-transform: uppercase;
 
@@ -448,6 +518,12 @@
   a {
     display: flex;
     gap: 1rem;
+    transition: color 250ms ease;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--wine);
+    }
   }
 }
 
@@ -530,6 +606,12 @@
       font-size: clamp(3.22rem, 9.2vw, 6.325rem);
       letter-spacing: -0.045em;
       line-height: 1;
+
+      &:hover,
+      &:focus-visible,
+      &[aria-current="page"] {
+        color: var(--wine-soft);
+      }
     }
   }
 
@@ -545,6 +627,10 @@
       color: inherit;
       cursor: pointer;
       font-size: 0.759rem;
+
+      @media (min-width: 1051px) {
+        font-size: 0.8349rem;
+      }
       letter-spacing: 0.12em;
     }
   }

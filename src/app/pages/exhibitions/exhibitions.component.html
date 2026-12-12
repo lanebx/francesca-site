@@ -58,14 +58,9 @@
     </p>
     <h1 id="exhibitions-title">{{ copy[language()].title }}</h1>
     <p class="exhibitions-intro__copy">{{ copy[language()].intro }}</p>
-    <a
-      class="exhibitions-intro__archive-link"
-      routerLink="/exhibitions"
-      fragment="complete-archive"
-      [queryParams]="{ lang: language() }"
-    >
-      {{ copy[language()].archiveLink }} <span aria-hidden="true">↓</span>
-    </a>
+    <p class="exhibitions-intro__scroll-hint">
+      {{ copy[language()].scrollHint }} <span aria-hidden="true">↓</span>
+    </p>
     <span class="exhibitions-intro__line" aria-hidden="true"></span>
   </section>
 

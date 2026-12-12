@@ -12,6 +12,10 @@
 .eyebrow {
   margin: 0;
   font-size: 0.65rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.715rem;
+  }
   font-weight: 500;
   letter-spacing: 0.18em;
   line-height: 1;
@@ -27,6 +31,10 @@
   padding-bottom: 0.6rem;
   color: var(--accent-red);
   font-size: 0.72rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.792rem;
+  }
   letter-spacing: 0.13em;
   text-transform: uppercase;
 
@@ -69,6 +77,18 @@
     color: var(--ink);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
+
+    .site-header__brand {
+      color: var(--wine);
+    }
+
+    .site-header__nav a:hover,
+    .site-header__nav a:focus-visible,
+    .language-switcher button.is-active,
+    .language-switcher button:hover,
+    .language-switcher button:focus-visible {
+      color: var(--wine);
+    }
   }
 }
 
@@ -81,6 +101,10 @@
   border-radius: 50%;
   font-family: var(--serif);
   font-size: 0.76rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.836rem;
+  }
   letter-spacing: 0.04em;
 }
 
@@ -89,6 +113,10 @@
   align-items: center;
   gap: clamp(1.1rem, 2vw, 2.25rem);
   font-size: 0.736rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.8096rem;
+  }
   letter-spacing: 0.12em;
   text-transform: uppercase;
 
@@ -129,6 +157,10 @@
     color: inherit;
     cursor: pointer;
     font-size: 0.667rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.7337rem;
+    }
     letter-spacing: 0.1em;
     opacity: 0.5;
     transition: opacity 250ms ease;
@@ -149,10 +181,18 @@
 @media (min-width: 1051px) {
   .site-header__nav {
     font-size: 0.8096rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.89056rem;
+    }
   }
 
   .language-switcher button {
     font-size: 0.7337rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.80707rem;
+    }
   }
 }
 
@@ -376,6 +416,10 @@
   grid-column: 1 / -1;
   margin: 0 0 1.2rem;
   font-size: 0.64rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.704rem;
+  }
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
@@ -426,6 +470,10 @@
   span {
     color: var(--accent-red);
     font-size: 0.68rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.748rem;
+    }
     letter-spacing: 0.15em;
   }
 }
@@ -438,6 +486,10 @@
   margin: 0;
   color: rgba(23, 23, 21, 0.62);
   font-size: 0.63rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.693rem;
+  }
   letter-spacing: 0.11em;
   line-height: 1.35;
   text-transform: uppercase;
@@ -460,6 +512,10 @@
   .text-link {
     padding-bottom: 0.45rem;
     font-size: 0.62rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.682rem;
+    }
     white-space: nowrap;
   }
 }
@@ -474,6 +530,10 @@
   gap: 1rem;
   color: #fff;
   font-size: 0.7274rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.80014rem;
+  }
   letter-spacing: 0.14em;
   text-transform: uppercase;
   transform: rotate(90deg) translateX(50%);
@@ -584,6 +644,10 @@
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   font-size: 0.68rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.748rem;
+  }
   letter-spacing: 0.1em;
   text-transform: uppercase;
 
@@ -657,6 +721,10 @@
 .quote p {
   margin: 4rem 0 0;
   font-size: 0.64rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.704rem;
+  }
   letter-spacing: 0.16em;
   text-transform: uppercase;
 }
@@ -737,6 +805,12 @@
   }
 }
 
+.biography .eyebrow,
+.institutions .eyebrow,
+.contact .eyebrow {
+  color: var(--wine-soft);
+}
+
 .contact {
   min-height: 100svh;
   padding: 9rem max(32px, calc((100vw - 1440px) / 2)) 2.5rem;
@@ -795,6 +869,10 @@
 
   > div > span {
     font-size: 0.61rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.671rem;
+    }
     letter-spacing: 0.14em;
     opacity: 0.62;
     text-transform: uppercase;
@@ -863,6 +941,10 @@
     box-shadow: 0 8px 30px rgba(23, 23, 21, 0.2);
     color: #fff;
     font-size: 0.6rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.66rem;
+    }
     letter-spacing: 0.13em;
     text-transform: uppercase;
     transition: background-color 250ms ease;
@@ -874,6 +956,10 @@
 
     i {
       font-size: 0.8rem;
+
+      @media (min-width: 1051px) {
+        font-size: 0.88rem;
+      }
       font-style: normal;
     }
   }
@@ -889,6 +975,10 @@
       clamp(1rem, 3vh, 2.4rem);
     color: rgba(244, 240, 231, 0.46);
     font-size: 0.58rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.638rem;
+    }
     letter-spacing: 0.14em;
   }
 
@@ -901,6 +991,10 @@
 
     > span:first-child {
       font-size: 0.61rem;
+
+      @media (min-width: 1051px) {
+        font-size: 0.671rem;
+      }
       letter-spacing: 0.14em;
       opacity: 0.65;
       text-transform: uppercase;
@@ -995,6 +1089,10 @@
     color: var(--ink);
     cursor: pointer;
     font-size: 0.66rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.726rem;
+    }
     letter-spacing: 0.13em;
     text-transform: uppercase;
     transition:
@@ -1011,6 +1109,10 @@
 
     i {
       font-size: 0.9rem;
+
+      @media (min-width: 1051px) {
+        font-size: 0.99rem;
+      }
       font-style: normal;
     }
   }
@@ -1052,6 +1154,10 @@
     top: 50%;
     right: 0;
     font-size: 0.9rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.99rem;
+    }
     font-style: normal;
     pointer-events: none;
     transform: translateY(-50%);
@@ -1065,6 +1171,10 @@
   padding-top: 1.3rem;
   border-top: 1px solid rgba(244, 240, 231, 0.26);
   font-size: 0.59rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.649rem;
+  }
   letter-spacing: 0.12em;
   text-transform: uppercase;
 
@@ -1171,6 +1281,10 @@
       color: inherit;
       cursor: pointer;
       font-size: 0.759rem;
+
+      @media (min-width: 1051px) {
+        font-size: 0.8349rem;
+      }
       letter-spacing: 0.12em;
     }
   }
@@ -1271,6 +1385,10 @@
 
     span {
       font-size: 0.52rem;
+
+      @media (min-width: 1051px) {
+        font-size: 0.572rem;
+      }
     }
   }
 
@@ -1278,6 +1396,10 @@
     gap: 0.7rem;
     margin-top: 0.7rem;
     font-size: 0.5rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.55rem;
+    }
 
     span + span::before {
       margin-right: 0.7rem;
@@ -1293,6 +1415,10 @@
 
   .hero__caption-actions .text-link {
     font-size: 0.54rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.594rem;
+    }
   }
 
   .hero__practice-inner {

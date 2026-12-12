@@ -3,8 +3,14 @@
   --warm-white: #f4f1ea;
   --paper: #faf9f5;
   --ash: #a7a198;
+  --wine-deep: #4f1412;
   --wine: #6d1c18;
-  --accent-red: #8a201b;
+  --wine-bright: #8a201b;
+  --wine-soft: #a4514a;
+  --wine-pale: #ead9d5;
+  --wine-wash: rgba(109, 28, 24, 0.08);
+  --wine-line: rgba(109, 28, 24, 0.28);
+  --accent-red: var(--wine-bright);
   --line: rgba(23, 23, 21, 0.18);
   --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino,
     "Times New Roman", serif;
@@ -63,6 +69,11 @@ img {
 }
 
 ::selection {
-  background: var(--wine);
-  color: var(--paper);
+  background: #d8d2c6;
+  color: var(--ink);
+}
+
+:where(a, button, input, select, textarea, [tabindex]):focus-visible {
+  outline: 1px solid var(--wine-soft);
+  outline-offset: 4px;
 }

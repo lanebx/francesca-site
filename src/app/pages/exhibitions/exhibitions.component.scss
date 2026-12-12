@@ -30,7 +30,12 @@
   border-radius: 50%;
   font-family: var(--serif);
   font-size: 0.76rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.836rem;
+  }
   letter-spacing: 0.04em;
+  color: var(--wine);
 }
 
 .site-header__nav {
@@ -38,12 +43,17 @@
   align-items: center;
   gap: clamp(1.1rem, 2vw, 2.25rem);
   font-size: 0.74rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.814rem;
+  }
   letter-spacing: 0.12em;
   text-transform: uppercase;
 
   a {
     position: relative;
     padding: 0.5rem 0;
+    transition: color 250ms ease;
 
     &::after {
       position: absolute;
@@ -64,6 +74,12 @@
       transform: scaleX(1);
       transform-origin: left;
     }
+
+    &:hover,
+    &:focus-visible,
+    &[aria-current="page"] {
+      color: var(--wine);
+    }
   }
 }
 
@@ -78,6 +94,10 @@
     background: transparent;
     cursor: pointer;
     font-size: 0.67rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.737rem;
+    }
     letter-spacing: 0.1em;
     opacity: 0.45;
 
@@ -85,6 +105,7 @@
     &:hover,
     &:focus-visible {
       opacity: 1;
+      color: var(--wine);
     }
   }
 }
@@ -109,8 +130,13 @@
   align-self: end;
   margin: 0 0 1.2rem;
   font-size: 0.63rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.693rem;
+  }
   letter-spacing: 0.15em;
   text-transform: uppercase;
+  color: var(--wine-soft);
 }
 
 .exhibitions-intro h1 {
@@ -132,26 +158,25 @@
   line-height: 1.35;
 }
 
-.exhibitions-intro__archive-link {
+.exhibitions-intro__scroll-hint {
   display: flex;
   grid-column: 2;
   align-items: center;
   justify-self: end;
   gap: 1rem;
-  margin-top: 2rem;
+  margin: 2rem 0 0;
   font-size: 0.58rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.638rem;
+  }
   letter-spacing: 0.13em;
   text-transform: uppercase;
+  color: var(--wine);
 
   span {
     font-family: var(--serif);
     font-size: 1rem;
-    transition: transform 300ms ease;
-  }
-
-  &:hover span,
-  &:focus-visible span {
-    transform: translateY(0.2rem);
   }
 }
 
@@ -161,7 +186,7 @@
   left: 0;
   width: 100%;
   height: 1px;
-  background: rgba(23, 23, 21, 0.18);
+  background: var(--wine-line);
 }
 
 .exhibitions-sequence {
@@ -187,8 +212,12 @@
   right: 0;
   display: flex;
   gap: 0.45rem;
-  color: rgba(23, 23, 21, 0.42);
+  color: var(--wine-soft);
   font-size: 0.55rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.605rem;
+  }
   letter-spacing: 0.12em;
 }
 
@@ -234,8 +263,13 @@
   align-items: center;
   gap: 1.5rem;
   padding: 0.95rem 1.1rem;
-  background: rgba(250, 248, 242, 0.95);
+  background: rgba(79, 20, 18, 0.94);
+  color: var(--paper);
   font-size: 0.53rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.583rem;
+  }
   letter-spacing: 0.14em;
   opacity: 0;
   text-transform: uppercase;
@@ -247,6 +281,10 @@
   i {
     font-family: var(--serif);
     font-size: 0.9rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.99rem;
+    }
     font-style: normal;
   }
 }
@@ -305,8 +343,12 @@
   justify-content: space-between;
   margin-bottom: 1.4rem;
   padding-top: 0.8rem;
-  border-top: 1px solid rgba(23, 23, 21, 0.2);
+  border-top: 1px solid var(--wine-line);
   font-size: 0.63rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.693rem;
+  }
   letter-spacing: 0.15em;
   text-transform: uppercase;
 }
@@ -329,6 +371,10 @@
   gap: 0.4rem;
   color: rgba(23, 23, 21, 0.6);
   font-size: 0.6rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.66rem;
+  }
   letter-spacing: 0.08em;
   line-height: 1.45;
   text-transform: uppercase;
@@ -341,6 +387,10 @@
 .eyebrow {
   margin: 0;
   font-size: 0.59rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.649rem;
+  }
   letter-spacing: 0.15em;
   text-transform: uppercase;
 }
@@ -356,6 +406,10 @@
   grid-template-columns: 1fr 3fr;
   gap: 3rem;
   padding-bottom: clamp(5rem, 9vw, 9rem);
+
+  > .eyebrow {
+    color: var(--wine-soft);
+  }
 
   h2 {
     scroll-margin-top: 112px;
@@ -397,6 +451,7 @@
     font-weight: 400;
     letter-spacing: -0.055em;
     line-height: 0.85;
+    color: var(--wine);
   }
 }
 
@@ -432,6 +487,10 @@
     color: var(--wine);
     font-family: var(--sans);
     font-size: 0.5rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.55rem;
+    }
     font-weight: 500;
     letter-spacing: 0.1em;
     text-transform: uppercase;
@@ -443,6 +502,10 @@
 .archive-record__material {
   color: rgba(23, 23, 21, 0.56);
   font-size: 0.54rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.594rem;
+  }
   letter-spacing: 0.07em;
   line-height: 1.45;
   text-transform: uppercase;
@@ -466,6 +529,10 @@
   padding: 5rem 0 2rem;
   border-top: 1px solid rgba(23, 23, 21, 0.16);
   font-size: 0.63rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.693rem;
+  }
   letter-spacing: 0.12em;
   text-transform: uppercase;
 
@@ -480,6 +547,12 @@
   a {
     display: flex;
     gap: 1rem;
+    transition: color 250ms ease;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--wine);
+    }
   }
 }
 
@@ -551,6 +624,11 @@
       font-size: clamp(3.2rem, 9.2vw, 6.3rem);
       letter-spacing: -0.045em;
       line-height: 1;
+
+      &:hover,
+      &:focus-visible {
+        color: var(--wine-soft);
+      }
     }
   }
 
@@ -565,6 +643,10 @@
       background: transparent;
       color: inherit;
       font-size: 0.76rem;
+
+      @media (min-width: 1051px) {
+        font-size: 0.836rem;
+      }
       letter-spacing: 0.12em;
     }
   }
@@ -579,7 +661,7 @@
   .exhibitions-intro__index,
   .exhibitions-intro h1,
   .exhibitions-intro__copy,
-  .exhibitions-intro__archive-link {
+  .exhibitions-intro__scroll-hint {
     grid-column: 1;
   }
 

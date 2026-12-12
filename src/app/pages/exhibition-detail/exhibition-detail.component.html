@@ -103,27 +103,6 @@
       </section>
     }
 
-    @if (current.publications?.length) {
-      <section class="related-publications" aria-labelledby="publications-title">
-        <p class="eyebrow" id="publications-title">{{ copy[language()].publications }}</p>
-        <div class="related-publications__list">
-          @for (publication of current.publications; track publication.href) {
-            <a [href]="publication.href" target="_blank" rel="noreferrer">
-              <span class="related-publications__source">
-                {{ publication.source[language()] }}
-                @if (publication.date) { · {{ publication.date }} }
-              </span>
-              <strong>{{ publication.title[language()] }}</strong>
-              <em>{{ publication.type }}</em>
-              <span class="related-publications__action">
-                {{ copy[language()].viewDocument }} ↗
-              </span>
-            </a>
-          }
-        </div>
-      </section>
-    }
-
     <nav class="exhibition-neighbours" aria-label="Browse exhibitions">
       <a
         [routerLink]="['/exhibitions', previousExhibition().slug]"

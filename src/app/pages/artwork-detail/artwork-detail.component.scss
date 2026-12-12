@@ -33,8 +33,13 @@
   cursor: pointer;
   font-family: inherit;
   font-size: 0.62rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.682rem;
+  }
   letter-spacing: 0.13em;
   text-transform: uppercase;
+  transition: color 250ms ease;
 
   span {
     font-family: var(--serif);
@@ -46,11 +51,17 @@
   &:focus-visible span {
     transform: translateX(-4px);
   }
+
+  &:hover,
+  &:focus-visible {
+    color: var(--wine);
+  }
 }
 
 .detail-header__brand {
   font-family: var(--serif);
   font-size: 1.02rem;
+  color: var(--wine);
 }
 
 .detail-header__languages {
@@ -64,6 +75,10 @@
     background: transparent;
     cursor: pointer;
     font-size: 0.6rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.66rem;
+    }
     letter-spacing: 0.08em;
     opacity: 0.36;
 
@@ -71,6 +86,7 @@
     &:hover,
     &:focus-visible {
       opacity: 1;
+      color: var(--wine);
     }
   }
 }
@@ -144,7 +160,8 @@
 
   &:hover,
   &:focus-visible {
-    background: var(--ink);
+    border-color: var(--wine);
+    background: var(--wine);
     color: var(--paper);
   }
 }
@@ -174,6 +191,10 @@
     background: none;
     cursor: pointer;
     font-size: 0.59rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.649rem;
+    }
     letter-spacing: 0.12em;
     opacity: 0.38;
     text-transform: uppercase;
@@ -182,10 +203,15 @@
     &:hover,
     &:focus-visible {
       opacity: 1;
+      color: var(--wine);
     }
 
     span {
       font-size: 0.48rem;
+
+      @media (min-width: 1051px) {
+        font-size: 0.528rem;
+      }
       vertical-align: super;
     }
   }
@@ -200,8 +226,12 @@
 
 .artwork-information__index {
   margin: 0 0 auto;
-  color: rgba(23, 23, 21, 0.42);
+  color: var(--wine-soft);
   font-size: 0.59rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.649rem;
+  }
   letter-spacing: 0.15em;
 }
 
@@ -217,7 +247,12 @@
 .artwork-information__year {
   margin: 1.35rem 0 3rem;
   font-size: 0.68rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.748rem;
+  }
   letter-spacing: 0.14em;
+  color: var(--wine);
 }
 
 .artwork-information dl {
@@ -236,6 +271,10 @@
   dd {
     margin: 0;
     font-size: 0.61rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.671rem;
+    }
     line-height: 1.45;
   }
 
@@ -252,6 +291,10 @@
   .eyebrow {
     margin: 0 0 1rem;
     font-size: 0.57rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.627rem;
+    }
     letter-spacing: 0.14em;
     text-transform: uppercase;
   }
@@ -269,21 +312,35 @@
   justify-content: space-between;
   margin-top: 3rem;
   padding: 1rem 0;
-  border-top: 1px solid var(--ink);
-  border-bottom: 1px solid var(--ink);
+  border-top: 1px solid var(--wine-line);
+  border-bottom: 1px solid var(--wine-line);
   font-size: 0.62rem;
+
+  @media (min-width: 1051px) {
+    font-size: 0.682rem;
+  }
   letter-spacing: 0.11em;
   text-transform: uppercase;
+  transition: color 250ms ease;
 
   span {
     font-family: var(--serif);
     font-size: 0.9rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.99rem;
+    }
     transition: transform 250ms ease;
   }
 
   &:hover span,
   &:focus-visible span {
     transform: translate(3px, -3px);
+  }
+
+  &:hover,
+  &:focus-visible {
+    color: var(--wine);
   }
 }
 
@@ -310,7 +367,7 @@
 
     &:hover,
     &:focus-visible {
-      background: var(--ink);
+      background: var(--wine-deep);
       color: var(--paper);
     }
   }
@@ -318,6 +375,10 @@
   span {
     margin-bottom: 1rem;
     font-size: 0.57rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.627rem;
+    }
     letter-spacing: 0.13em;
     text-transform: uppercase;
   }
@@ -345,6 +406,10 @@
 
   a {
     font-size: 0.65rem;
+
+    @media (min-width: 1051px) {
+      font-size: 0.715rem;
+    }
     letter-spacing: 0.12em;
     text-transform: uppercase;
   }
