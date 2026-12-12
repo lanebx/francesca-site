@@ -992,7 +992,8 @@
 
   .exhibition__content h2 {
     margin-top: 1.5rem;
-    font-size: clamp(4.2rem, 21vw, 7rem);
+    font-size: min(calc((100vw - 40px) / 4.55), 7rem);
+    overflow-wrap: anywhere;
   }
 
   .exhibition__meta {
