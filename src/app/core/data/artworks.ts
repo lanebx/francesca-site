@@ -238,7 +238,7 @@ export const ARTWORK_FILTERS: ArtworkFilter[] = [
   },
   {
     id: 'ash-memory',
-    label: localized('Ash & Memory', 'Cendre & Mémoire', '재와 기억'),
+    label: localized('Ash & Light', 'Cendre & Lumière', '재와 빛'),
   },
   {
     id: 'peace-hope',

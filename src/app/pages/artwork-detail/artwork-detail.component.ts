@@ -194,9 +194,9 @@ export class ArtworkDetailComponent {
   categoryLabel(category: string): string {
     const labels = {
       'ash-memory': {
-        en: 'Ash & Memory',
-        fr: 'Cendre & Mémoire',
-        ko: '재와 기억',
+        en: 'Ash & Light',
+        fr: 'Cendre & Lumière',
+        ko: '재와 빛',
       },
       'peace-hope': {
         en: 'Peace & Hope',

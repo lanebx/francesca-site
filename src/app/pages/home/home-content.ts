@@ -1,6 +1,6 @@
 export const HOME_COPY = {
   en: {
-    descriptor: 'Korean-born artist based in Avignon, France',
+    descriptor: 'Korean-born artist based in London and Provence',
     menu: {
       works: 'Works',
       exhibitions: 'Exhibitions',
@@ -26,7 +26,7 @@ export const HOME_COPY = {
     },
     statementEyebrow: 'The practice',
     statement:
-      'Working with ash, memory and light, Francesca Cho transforms traces of loss into enduring images of hope.',
+      'Working with ash and light, Francesca Cho transforms traces of loss into enduring images of hope.',
     viewWork: 'View work',
     viewAllWorks: 'View all works',
     exhibitionEyebrow: 'Latest exhibition',
@@ -42,7 +42,7 @@ export const HOME_COPY = {
     biographyTitle:
       'From Korea to London, and from London to the light of southern France.',
     biographyBody:
-      'Her practice has travelled through painting, site-specific installation and performance, while returning to a singular material language of ash, remembrance and peace.',
+      'Her practice has travelled through painting, site-specific installation and performance, while returning to a singular material language of ash and peace.',
     biographyCta: 'Discover the biography',
     pressEyebrow: 'Selected institutions',
     contactEyebrow: 'Inquiries',
@@ -64,7 +64,7 @@ export const HOME_COPY = {
     directionsLabel: 'Get directions',
   },
   fr: {
-    descriptor: 'Artiste d’origine coréenne basée à Avignon, France',
+    descriptor: 'Artiste d’origine coréenne basée à Londres et en Provence',
     menu: {
       works: 'Œuvres',
       exhibitions: 'Expositions',
@@ -90,7 +90,7 @@ export const HOME_COPY = {
     },
     statementEyebrow: 'La pratique',
     statement:
-      'À travers la cendre, la mémoire et la lumière, Francesca Cho transforme les traces de la perte en images durables d’espoir.',
+      'À travers la cendre et la lumière, Francesca Cho transforme les traces de la perte en images durables d’espoir.',
     viewWork: 'Voir l’œuvre',
     viewAllWorks: 'Voir toutes les œuvres',
     exhibitionEyebrow: 'Dernière exposition',
@@ -106,7 +106,7 @@ export const HOME_COPY = {
     biographyTitle:
       'De la Corée à Londres, puis de Londres à la lumière du sud de la France.',
     biographyBody:
-      'Sa pratique traverse la peinture, l’installation in situ et la performance, tout en revenant à un langage singulier fait de cendre, de mémoire et de paix.',
+      'Sa pratique traverse la peinture, l’installation in situ et la performance, tout en revenant à un langage singulier fait de cendre et de paix.',
     biographyCta: 'Découvrir la biographie',
     pressEyebrow: 'Institutions sélectionnées',
     contactEyebrow: 'Demandes',
@@ -128,7 +128,7 @@ export const HOME_COPY = {
     directionsLabel: 'Itinéraire',
   },
   ko: {
-    descriptor: '프랑스 아비뇽을 기반으로 활동하는 한국 출신 작가',
+    descriptor: '런던과 프로방스를 기반으로 활동하는 한국 출신 작가',
     menu: {
       works: '작품',
       exhibitions: '전시',
@@ -154,7 +154,7 @@ export const HOME_COPY = {
     },
     statementEyebrow: '작업 세계',
     statement:
-      '조 프란체스카는 재, 기억, 빛을 통해 상실의 흔적을 오래 지속되는 희망의 이미지로 변환합니다.',
+      '조 프란체스카는 재와 빛을 통해 상실의 흔적을 오래 지속되는 희망의 이미지로 변환합니다.',
     viewWork: '작품 보기',
     viewAllWorks: '모든 작품 보기',
     exhibitionEyebrow: '최근 전시',
@@ -170,7 +170,7 @@ export const HOME_COPY = {
     biographyTitle:
       '한국에서 런던으로, 그리고 런던에서 프랑스 남부의 빛으로.',
     biographyBody:
-      '그의 작업은 회화, 장소 특정적 설치, 퍼포먼스를 가로지르며 재와 기억, 평화라는 고유한 물질 언어로 되돌아옵니다.',
+      '그의 작업은 회화, 장소 특정적 설치, 퍼포먼스를 가로지르며 재와 평화라는 고유한 물질 언어로 되돌아옵니다.',
     biographyCta: '작가 소개 보기',
     pressEyebrow: '주요 기관',
     contactEyebrow: '문의',
