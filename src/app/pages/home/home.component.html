@@ -140,14 +140,18 @@
       <div class="hero__museum" aria-label="Selected paintings">
         <figure class="hero__museum-view scroll-reveal">
           <div class="hero__art-object">
-            <div class="hero__art-frame">
+            <a
+              class="hero__art-frame"
+              routerLink="/works/aout-2021"
+              [queryParams]="{ lang: language(), from: 'home' }"
+            >
               <img
                 src="assets/images/paintings/2020-2021/aout-2021.webp"
                 width="1398" height="1125"
                 loading="lazy" decoding="async"
                 alt="Aout, 2021, by Francesca Cho"
               />
-            </div>
+            </a>
           </div>
           <figcaption class="hero__caption">
             <div class="hero__caption-heading">
@@ -173,14 +177,18 @@
 
         <figure class="hero__museum-view scroll-reveal">
           <div class="hero__art-object">
-            <div class="hero__art-frame">
+            <a
+              class="hero__art-frame"
+              routerLink="/works/twin-but-twin-v-2018-2019"
+              [queryParams]="{ lang: language(), from: 'home' }"
+            >
               <img
                 src="assets/images/paintings/2018-2019/twin-but-twin-5-2018-2019.webp"
                 width="2106" height="747"
                 loading="lazy" decoding="async"
                 alt="Twin but Twin V, 2018–2019, by Francesca Cho"
               />
-            </div>
+            </a>
           </div>
           <figcaption class="hero__caption">
             <div class="hero__caption-heading">
@@ -206,14 +214,18 @@
 
         <figure class="hero__museum-view scroll-reveal">
           <div class="hero__art-object">
-            <div class="hero__art-frame">
+            <a
+              class="hero__art-frame"
+              routerLink="/works/larmes-dans-locean-et-le-ciel-2017"
+              [queryParams]="{ lang: language(), from: 'home' }"
+            >
               <img
                 src="assets/images/paintings/2017/larmes-dans-locean-et-le-ciel-2017.webp"
                 width="1110" height="1417"
                 loading="lazy" decoding="async"
                 alt="Larmes dans l’océan et le ciel, 2017, by Francesca Cho"
               />
-            </div>
+            </a>
           </div>
           <figcaption class="hero__caption">
             <div class="hero__caption-heading">

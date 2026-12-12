@@ -308,8 +308,16 @@
   align-items: center;
   justify-content: center;
   padding: 22px;
+  pointer-events: none;
+
+  &:focus-visible img {
+    outline: 2px solid var(--wine);
+    outline-offset: 5px;
+  }
 
   img {
+    pointer-events: auto;
+    cursor: pointer;
     position: static;
     width: auto;
     max-width: 100%;
