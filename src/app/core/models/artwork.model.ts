@@ -1,5 +1,5 @@
 export type ArtworkCategory =
-  | 'ash-memory'
+  | 'ash-light'
   | 'peace-hope'
   | 'twin-but-twin'
   | 'installations';
@@ -12,6 +12,7 @@ export type LocalizedText = Record<SiteLanguage, string>;
 
 export interface ArtworkViews {
   artwork: string;
+  preview?: string;
   detail?: string[];
   framed?: string;
   inSitu?: string;

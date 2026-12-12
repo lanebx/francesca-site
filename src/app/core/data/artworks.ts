@@ -176,9 +176,9 @@ export const artworkTitle = (
 ): string => artworkTitles[artwork.slug]?.[language] ?? artwork.title;
 
 const practiceDescription = localized(
-  'Ash, pigment and remembered experience meet in a restrained surface where loss is held alongside the possibility of renewal.',
-  'La cendre, le pigment et l’expérience remémorée se rencontrent dans une surface retenue où la perte côtoie la possibilité d’un renouveau.',
-  '재와 안료, 기억된 경험이 절제된 화면에서 만나 상실과 새로움의 가능성을 함께 품습니다.',
+  'Ash and pigment form a quiet surface that suggests both loss and renewal.',
+  'La cendre et le pigment composent une surface sobre qui évoque à la fois la perte et le renouveau.',
+  '재와 안료가 절제된 화면에서 만나 상실과 새로움의 가능성을 함께 품습니다.',
 );
 
 const peaceDescription = localized(
@@ -237,7 +237,7 @@ export const ARTWORK_FILTERS: ArtworkFilter[] = [
     label: localized('All', 'Toutes', '전체'),
   },
   {
-    id: 'ash-memory',
+    id: 'ash-light',
     label: localized('Ash & Light', 'Cendre & Lumière', '재와 빛'),
   },
   {
@@ -262,6 +262,7 @@ export const ARTWORKS: Artwork[] = [
     description: peaceDescription,
     views: {
       artwork: 'assets/images/paintings/2025/hope-2025.png',
+      preview: 'assets/images/paintings/2025/hope-2025.webp',
     },
   },
   {
@@ -275,13 +276,14 @@ export const ARTWORKS: Artwork[] = [
     description: peaceDescription,
     views: {
       artwork: 'assets/images/paintings/2025/pray-for-peace-2025.png',
+      preview: 'assets/images/paintings/2025/pray-for-peace-2025.webp',
     },
   },
   {
     slug: 'la-vie-renaissance-des-cendres-2025',
     title: 'La Vie, Renaissance des Cendres',
     year: '2025',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.ashMixedCanvas,
     dimensions: '',
     presentation: 'center',
@@ -289,6 +291,7 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2025/la-vie-renaissance-des-cendres-2025.png',
+      preview: 'assets/images/paintings/2025/la-vie-renaissance-des-cendres-2025.webp',
     },
   },
   {
@@ -305,6 +308,7 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2025/love-and-peace-2024-2025.png',
+      preview: 'assets/images/paintings/2025/love-and-peace-2024-2025.webp',
     },
   },
   {
@@ -322,32 +326,35 @@ export const ARTWORKS: Artwork[] = [
     description: peaceDescription,
     views: {
       artwork: 'assets/images/paintings/2024/pray-for-no-9-2024.png',
+      preview: 'assets/images/paintings/2024/pray-for-no-9-2024.webp',
     },
   },
   {
     slug: 'endured-spirit-2023',
     title: 'Endured Spirit',
     year: '2023',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.oilCanvas,
     dimensions: '24 × 30 cm',
     presentation: 'left',
     description: practiceDescription,
     views: {
       artwork: 'assets/images/paintings/2023/endured-spirit-2023.png',
+      preview: 'assets/images/paintings/2023/endured-spirit-2023.webp',
     },
   },
   {
     slug: 'untitled-2023',
     title: 'Untitled',
     year: '2023',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.oilCanvas,
     dimensions: '45 × 27 cm',
     presentation: 'center',
     description: practiceDescription,
     views: {
       artwork: 'assets/images/paintings/2023/untitled-2023.png',
+      preview: 'assets/images/paintings/2023/untitled-2023.webp',
     },
   },
   {
@@ -361,6 +368,7 @@ export const ARTWORKS: Artwork[] = [
     description: peaceDescription,
     views: {
       artwork: 'assets/images/paintings/2022/stop-war-2022.png',
+      preview: 'assets/images/paintings/2022/stop-war-2022.webp',
     },
   },
   {
@@ -375,6 +383,7 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2022/pour-tous-les-coeurs-innocents-1-2022.png',
+      preview: 'assets/images/paintings/2022/pour-tous-les-coeurs-innocents-1-2022.webp',
     },
   },
   {
@@ -389,6 +398,7 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2022/pour-tous-les-coeurs-innocents-2-2022.png',
+      preview: 'assets/images/paintings/2022/pour-tous-les-coeurs-innocents-2-2022.webp',
     },
   },
   {
@@ -403,13 +413,14 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2022/untitled-blue-and-gold-2022.png',
+      preview: 'assets/images/paintings/2022/untitled-blue-and-gold-2022.webp',
     },
   },
   {
     slug: 'aucun-proche-2020-2021',
     title: 'Aucun proche',
     year: '2020—2021',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.mixedMedia,
     dimensions: '100 × 40 cm',
     presentation: 'wide',
@@ -418,32 +429,35 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2020-2021/aucun-proche-2020-2021.png',
+      preview: 'assets/images/paintings/2020-2021/aucun-proche-2020-2021.webp',
     },
   },
   {
     slug: 'aout-2021',
     title: 'Août',
     year: '2021',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.mixedMedia,
     dimensions: '61 × 40 cm',
     presentation: 'left',
     description: practiceDescription,
     views: {
       artwork: 'assets/images/paintings/2020-2021/aout-2021.png',
+      preview: 'assets/images/paintings/2020-2021/aout-2021.webp',
     },
   },
   {
     slug: 'premier-janvier-2021',
     title: '1er janvier',
     year: '2021',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.mixedMedia,
     dimensions: '61 × 40 cm',
     presentation: 'right',
     description: practiceDescription,
     views: {
       artwork: 'assets/images/paintings/2020-2021/1er-janvier-2021.png',
+      preview: 'assets/images/paintings/2020-2021/1er-janvier-2021.webp',
     },
   },
   {
@@ -459,6 +473,7 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2018-2019/twin-but-twin-5-2018-2019.png',
+      preview: 'assets/images/paintings/2018-2019/twin-but-twin-5-2018-2019.webp',
     },
   },
   {
@@ -474,13 +489,14 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2018-2019/twin-but-twin-7-2018-2019.png',
+      preview: 'assets/images/paintings/2018-2019/twin-but-twin-7-2018-2019.webp',
     },
   },
   {
     slug: 'larmes-dans-locean-et-le-ciel-2017',
     title: 'Larmes dans l’océan et le ciel',
     year: '2017',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.ashMixedCanvas,
     dimensions: '153 × 194 cm',
     presentation: 'left',
@@ -488,13 +504,14 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2017/larmes-dans-locean-et-le-ciel-2017.png',
+      preview: 'assets/images/paintings/2017/larmes-dans-locean-et-le-ciel-2017.webp',
     },
   },
   {
     slug: 'ors-capricieux-2017',
     title: 'Ors capricieux',
     year: '2017',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.ashMixedCanvas,
     dimensions: '',
     presentation: 'center',
@@ -502,6 +519,7 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2017/ors-capricieux-2017.png',
+      preview: 'assets/images/paintings/2017/ors-capricieux-2017.webp',
     },
   },
   {
@@ -516,45 +534,49 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2017/twin-but-twin-5-2017.png',
+      preview: 'assets/images/paintings/2017/twin-but-twin-5-2017.webp',
     },
   },
   {
     slug: 'ash-painting-i-2017',
     title: 'Ash Painting I',
     year: '2017',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.ashMixedCanvas,
     dimensions: '',
     presentation: 'right',
     description: practiceDescription,
     views: {
       artwork: 'assets/images/paintings/2017/ash-painting-1-2017.png',
+      preview: 'assets/images/paintings/2017/ash-painting-1-2017.webp',
     },
   },
   {
     slug: 'ash-painting-iii-2017',
     title: 'Ash Painting III',
     year: '2017',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.ashMixedCanvas,
     dimensions: '',
     presentation: 'center',
     description: practiceDescription,
     views: {
       artwork: 'assets/images/paintings/2017/ash-painting-3-2017.png',
+      preview: 'assets/images/paintings/2017/ash-painting-3-2017.webp',
     },
   },
   {
     slug: 'silence-2017',
     title: 'Silence',
     year: '2017',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.ashMixedCanvas,
     dimensions: '',
     presentation: 'left',
     description: practiceDescription,
     views: {
       artwork: 'assets/images/paintings/2017/silence-2017.png',
+      preview: 'assets/images/paintings/2017/silence-2017.webp',
     },
   },
   {
@@ -569,6 +591,7 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2016/twin-but-twin-3-2016.png',
+      preview: 'assets/images/paintings/2016/twin-but-twin-3-2016.webp',
     },
   },
   {
@@ -583,32 +606,35 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2015/love-and-humility-2015.png',
+      preview: 'assets/images/paintings/2015/love-and-humility-2015.webp',
     },
   },
   {
     slug: 'solo-2015',
     title: 'Solo',
     year: '2015',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.oilAshCanvas,
     dimensions: '',
     presentation: 'center',
     description: practiceDescription,
     views: {
       artwork: 'assets/images/paintings/2015/solo-2015.png',
+      preview: 'assets/images/paintings/2015/solo-2015.webp',
     },
   },
   {
     slug: 'untitled-2015',
     title: 'Untitled',
     year: '2015',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.oilAshCanvas,
     dimensions: '',
     presentation: 'right',
     description: practiceDescription,
     views: {
       artwork: 'assets/images/paintings/2015/untitled-2015.png',
+      preview: 'assets/images/paintings/2015/untitled-2015.webp',
     },
   },
   {
@@ -623,6 +649,7 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2015/twin-but-twin-1-2015.png',
+      preview: 'assets/images/paintings/2015/twin-but-twin-1-2015.webp',
     },
   },
   {
@@ -637,6 +664,7 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2015/twin-but-twin-2-2015.png',
+      preview: 'assets/images/paintings/2015/twin-but-twin-2-2015.webp',
     },
   },
   {
@@ -684,7 +712,7 @@ export const ARTWORKS: Artwork[] = [
     slug: 'evergreen-by-the-river-thames-i-2013',
     title: 'Evergreen by the River Thames I',
     year: '2013',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.oilAshBoard,
     dimensions: '24 × 31 cm',
     presentation: 'left',
@@ -698,7 +726,7 @@ export const ARTWORKS: Artwork[] = [
     slug: 'evergreen-by-the-river-thames-ii-2013',
     title: 'Evergreen by the River Thames II',
     year: '2013',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.oilAshBoard,
     dimensions: '24 × 31 cm',
     presentation: 'right',
@@ -740,7 +768,7 @@ export const ARTWORKS: Artwork[] = [
     slug: 'paradox-i-2013',
     title: 'Paradox I',
     year: '2013',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.oilAshCanvas,
     dimensions: '30 × 40 cm',
     presentation: 'right',
@@ -753,7 +781,7 @@ export const ARTWORKS: Artwork[] = [
     slug: 'paradox-ii-2013',
     title: 'Paradox II',
     year: '2013',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.oilAshCanvas,
     dimensions: '30 × 40 cm',
     presentation: 'left',
@@ -766,7 +794,7 @@ export const ARTWORKS: Artwork[] = [
     slug: 'life-without-words-i-2013',
     title: 'Life without Words I',
     year: '2013',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.oilAshCanvas,
     dimensions: '29 × 24 cm',
     presentation: 'left',
@@ -780,7 +808,7 @@ export const ARTWORKS: Artwork[] = [
     slug: 'life-without-words-ii-2013',
     title: 'Life without Words II',
     year: '2013',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.oilAshCanvas,
     dimensions: '30 × 25 cm',
     presentation: 'right',
@@ -794,7 +822,7 @@ export const ARTWORKS: Artwork[] = [
     slug: 'self-deception-2013',
     title: 'Self-Deception',
     year: '2013',
-    category: 'ash-memory',
+    category: 'ash-light',
     medium: medium.oilAshCanvas,
     dimensions: '',
     presentation: 'center',
@@ -802,6 +830,7 @@ export const ARTWORKS: Artwork[] = [
     views: {
       artwork:
         'assets/images/paintings/2013/self-deception-2013.png',
+      preview: 'assets/images/paintings/2013/self-deception-2013.webp',
     },
   },
 ];

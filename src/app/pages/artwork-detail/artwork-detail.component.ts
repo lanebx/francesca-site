@@ -193,7 +193,7 @@ export class ArtworkDetailComponent {
 
   categoryLabel(category: string): string {
     const labels = {
-      'ash-memory': {
+      'ash-light': {
         en: 'Ash & Light',
         fr: 'Cendre & Lumière',
         ko: '재와 빛',

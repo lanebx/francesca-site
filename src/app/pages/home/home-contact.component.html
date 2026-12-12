@@ -1,0 +1,103 @@
+<div class="contact__layout">
+  <div class="contact__aside">
+    <div class="contact__intro scroll-reveal">
+      <p class="eyebrow">{{ text().contactEyebrow }}</p>
+      <h2 id="contact-title">{{ text().contactTitle }}</h2>
+      <p>{{ text().contactBody }}</p>
+    </div>
+
+    <div class="contact__details scroll-reveal scroll-reveal--delay-1">
+      <div>
+        <span>{{ text().visitLabel }}</span>
+        <address>
+          Galerie Atelier FCW<br />
+          48 Rue Limas<br />
+          84000 Avignon, France
+        </address>
+      </div>
+      <div>
+        <span>{{ text().followLabel }}</span>
+        <a
+          href="https://www.instagram.com/chofrancesca/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          Instagram <i aria-hidden="true">↗</i>
+        </a>
+      </div>
+    </div>
+
+    <div class="contact__map scroll-reveal scroll-reveal--delay-1">
+      <iframe
+        title="Galerie Atelier FCW — 48 Rue Limas, Avignon"
+        src="https://www.google.com/maps?q=Galerie%20Atelier%20FCW%2C%2048%20Rue%20Limas%2C%2084000%20Avignon%2C%20France&amp;output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        tabindex="-1"
+      ></iframe>
+      <a
+        href="https://www.google.com/maps/search/?api=1&amp;query=Galerie%20Atelier%20FCW%2C%2048%20Rue%20Limas%2C%2084000%20Avignon%2C%20France"
+        target="_blank"
+        rel="noreferrer"
+      >
+        <span>{{ text().directionsLabel }}</span>
+        <i aria-hidden="true">↗</i>
+      </a>
+    </div>
+  </div>
+
+  <form class="contact__form scroll-reveal scroll-reveal--delay-1">
+    <p class="contact__form-number" aria-hidden="true">01 — 04</p>
+    <label>
+      <span>{{ text().formName }}</span>
+      <input type="text" autocomplete="name" required />
+    </label>
+    <label>
+      <span>{{ text().formEmail }}</span>
+      <input type="email" autocomplete="email" required />
+    </label>
+    <label class="contact__subject">
+      <span>{{ text().formSubject }}</span>
+      <span class="contact__select">
+        <select required>
+          <option value="" selected disabled>
+            {{ text().formSubjectPlaceholder }}
+          </option>
+          <option value="exhibition">
+            {{ text().formSubjectExhibition }}
+          </option>
+          <option value="artwork">
+            {{ text().formSubjectArtwork }}
+          </option>
+          <option value="press">
+            {{ text().formSubjectPress }}
+          </option>
+          <option value="other">
+            {{ text().formSubjectOther }}
+          </option>
+        </select>
+        <i aria-hidden="true">↓</i>
+      </span>
+    </label>
+    <label class="contact__message">
+      <span>{{ text().formMessage }}</span>
+      <textarea rows="4" required></textarea>
+    </label>
+    <button type="button">
+      <span>{{ text().formSubmit }}</span>
+      <i aria-hidden="true">↗</i>
+    </button>
+  </form>
+</div>
+
+<footer class="contact__footer scroll-reveal">
+  <span>© Francesca Cho 2026</span>
+  <span>Galerie Atelier FCW · Avignon, France</span>
+  <a
+    href="https://www.instagram.com/chofrancesca/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    Instagram ↗
+  </a>
+</footer>

@@ -468,9 +468,9 @@ export const EXHIBITIONS: Exhibition[] = [
     venue: ['Cloître Saint-Louis', 'Cloître Saint-Louis', '생루이 회랑'],
     type: ['Installation, painting and video', 'Installation, peinture et vidéo', '설치, 회화 및 영상'],
     description: [
-      'Presented within Variations Artistiques, this installation joined the monumental painting Unopened Book with suspended and charred materials. Its title, also shown in Korean, asked viewers to remember lives and histories threatened with disappearance.',
-      'Présentée dans le cadre de Variations Artistiques, l’installation associait la peinture monumentale Unopened Book à des matériaux suspendus et carbonisés. Son titre, également donné en coréen, invitait à se souvenir des vies et des histoires menacées de disparition.',
-      'Variations Artistiques에서 선보인 이 설치는 대형 회화 Unopened Book과 매달린 탄화 재료를 결합했습니다. 한국어로도 제시된 제목은 사라질 위기에 놓인 삶과 역사를 기억하라고 요청합니다.',
+      'Presented within Variations Artistiques, this installation joined the monumental painting Unopened Book with suspended and charred materials.',
+      'Présentée dans le cadre de Variations Artistiques, l’installation associait la peinture monumentale Unopened Book à des matériaux suspendus et carbonisés.',
+      'Variations Artistiques에서 선보인 이 설치는 대형 회화 Unopened Book과 매달린 탄화 재료를 결합했습니다.',
     ],
     featured: true,
     media: [
@@ -931,7 +931,7 @@ export const EXHIBITIONS: Exhibition[] = [
     country: KOREA,
     venue: ['Pyunghwa Gallery', 'Galerie Pyunghwa', '평화화랑'],
     type: SOLO,
-    description: ['A Seoul solo exhibition in which Francesca Cho used ash and quiet, layered surfaces to approach memory, division and the possibility of peace. Contemporary notices preserve the dates, venue and critical framing of the exhibition.', 'Une exposition personnelle à Séoul où Francesca Cho a utilisé la cendre et des surfaces silencieuses et stratifiées pour aborder la mémoire, la division et la possibilité de la paix. Les annonces d’époque conservent les dates, le lieu et le contexte critique.', '서울 개인전으로 조 프란체스카는 재와 고요하게 겹쳐진 화면을 통해 기억, 분단, 평화의 가능성에 다가갔습니다.'],
+    description: ['A Seoul solo exhibition in which Francesca Cho used ash and quiet, layered surfaces to approach division and the possibility of peace. Contemporary notices preserve the dates, venue and critical framing of the exhibition.', 'Une exposition personnelle à Séoul où Francesca Cho a utilisé la cendre et des surfaces silencieuses et stratifiées pour aborder la division et la possibilité de la paix. Les annonces d’époque conservent les dates, le lieu et le contexte critique.', '서울 개인전으로 조 프란체스카는 재와 고요하게 겹쳐진 화면을 통해 분단과 평화의 가능성에 다가갔습니다.'],
     publications: [
       publication('article', ['The Silence of Time in Seoul', 'Le Silence du Temps à Séoul', '서울 시간의 침묵'], same('London Korean Links'), 'https://londonkoreanlinks.net/2010/01/04/the-silence-of-time-francesca-cho-in-seoul/', '2010'),
       publication('article', ['Korean exhibition notice', 'Annonce coréenne de l’exposition', '한국 전시 공지'], ['Catholic Times', 'Catholic Times', '가톨릭신문'], 'https://m.catholictimes.org/mobile/article_view.php?aid=185566', '2010'),

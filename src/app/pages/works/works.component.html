@@ -143,7 +143,7 @@
               <figure>
                 <div class="artwork-card__media">
                   <img
-                    [src]="item.artwork.views.artwork"
+                    [src]="item.artwork.views.preview ?? item.artwork.views.artwork"
                     [alt]="
                       artworkTitle(item.artwork, language()) +
                       ', ' +

@@ -105,7 +105,7 @@ export class WorksComponent implements AfterViewInit {
       critics: 'Critics',
       exhibitions: 'Exhibitions',
       intro:
-        'A slow encounter with painting, ash and memory. Scroll without hurry.',
+        'A slow encounter with painting, ash and light. Scroll without hurry.',
       open: 'View work',
       publications: 'Publications',
       title: 'Works',
@@ -118,7 +118,7 @@ export class WorksComponent implements AfterViewInit {
       critics: 'Critiques',
       exhibitions: 'Expositions',
       intro:
-        'Une rencontre lente avec la peinture, la cendre et la mémoire. Prenez le temps de regarder.',
+        'Une rencontre lente avec la peinture, la cendre et la lumière. Prenez le temps de regarder.',
       open: 'Voir l’œuvre',
       publications: 'Publications',
       title: 'Œuvres',
@@ -131,7 +131,7 @@ export class WorksComponent implements AfterViewInit {
       critics: '비평',
       exhibitions: '전시',
       intro:
-        '회화와 재, 기억을 천천히 마주하는 시간입니다. 서두르지 말고 감상하세요.',
+        '회화와 재, 빛을 천천히 마주하는 시간입니다. 서두르지 말고 감상하세요.',
       open: '작품 보기',
       publications: '출판물',
       title: '작품',
